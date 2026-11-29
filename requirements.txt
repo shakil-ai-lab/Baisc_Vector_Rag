@@ -1,0 +1,10 @@
+# Lower bounds only: these were not installed or run in the environment where the
+# project was written, so run `pip freeze > requirements.lock.txt` after a successful
+# install if you want to record exact versions.
+streamlit>=1.35
+PyMuPDF>=1.24
+sentence-transformers>=3.0
+chromadb>=0.5
+requests>=2.31
+python-dotenv>=1.0
+pytest>=8.0
